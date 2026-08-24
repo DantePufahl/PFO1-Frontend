@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio personal de Dante Pufahl — Frontend Developer con enfoque en UX/UI." />
+  <title>Dante Pufahl — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== HEADER: Navbar + Hero ===== -->
+  <header id="hero">
+
+    <nav class="navbar" aria-label="Navegación principal">
+      <a href="#hero" class="nav-logo">DP</a>
+
+      <!-- Hamburger toggle (CSS-only) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true" />
+      <label for="nav-toggle" class="nav-hamburger" aria-label="Abrir menú de navegación">
+        <span></span><span></span><span></span>
+      </label>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+        <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+        <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+
+        <li>
+          <a href="https://github.com/DantePufahl" target="_blank" rel="noopener noreferrer" class="nav-link nav-github"
+            aria-label="Perfil de GitHub de Dante Pufahl (nueva pestaña)">
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"
+              aria-hidden="true">
+
+              <path
+                d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+            </svg>
+
+            GitHub
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Hero content -->
+    <div class="hero-content">
+
+      <div class="hero-text">
+
+        <span class="hero-greeting">Hola, soy</span>
+
+        <h1 class="hero-name">
+          Dante <span class="hero-lastname">Pufahl</span>
+        </h1>
+
+        <p class="hero-title">
+          Frontend Developer
+          <span class="accent">con enfoque en UX/UI</span>
+        </p>
+
+        <p class="hero-bio">
+          Creo interfaces intuitivas y orientadas a producto, combinando
+          desarrollo frontend, diseño UX/UI y una mirada centrada en las
+          necesidades reales de los usuarios.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#proyectos" class="btn btn-primary">
+            Ver mis proyectos
+          </a>
+
+          <a href="#contacto" class="btn btn-secondary">
+            Contactame
+          </a>
+        </div>
+
+      </div>
+
+      <div class="hero-image">
+
+        <div class="avatar-wrapper" aria-hidden="true">
+
+          <div class="avatar-ring"></div>
+
+          <img src="./img/Perfil.png" alt="Foto de perfil de Dante Pufahl" class="avatar-img" />
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <div class="scroll-dot"></div>
+    </div>
+
+  </header>
+
+
+  <!-- ===== MAIN ===== -->
+  <main>
+
+    <!-- ===== SOBRE MÍ ===== -->
+    <section id="sobre-mi" class="section">
+
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-num" aria-hidden="true">01</span>
+          <h2 class="section-title">Sobre mí</h2>
+        </div>
+
+        <div class="about-grid">
+
+          <div class="about-text">
+
+            <p>
+              Soy Dante Pufahl, Técnico en Programación y estudiante de la
+              Tecnicatura en Desarrollo de Software. Me especializo en
+              desarrollo frontend y UX/UI, combinando mis conocimientos
+              técnicos con el diseño de interfaces para crear experiencias
+              digitales claras, intuitivas y funcionales.
+            </p>
+
+            <p>
+              Me interesa especialmente el desarrollo de productos digitales,
+              donde pueda participar tanto en la definición de la experiencia
+              como en su implementación. Busco seguir creciendo profesionalmente
+              en proyectos donde el diseño, la tecnología y las necesidades
+              del usuario trabajen juntos.
+            </p>
+
+            <ul class="about-meta" role="list">
+
+              <li class="about-meta-item">
+                <span aria-hidden="true">📍</span>
+                <span>Buenos Aires, Argentina</span>
+              </li>
+
+              <li class="about-meta-item">
+                <span aria-hidden="true">💼</span>
+                <span>Abierto a oportunidades y nuevos proyectos</span>
+              </li>
+
+            </ul>
+
+            <a href="https://github.com/DantePufahl" target="_blank" rel="noopener noreferrer" class="github-link"
+              aria-label="Ver perfil de GitHub de Dante Pufahl (abre en nueva pestaña)">
+
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"
+                aria-hidden="true">
+
+                <path
+                  d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+              </svg>
+
+              github.com/DantePufahl
+
+            </a>
+
+          </div>
+
+
+          <div class="about-img-wrapper">
+
+            <img src="./img/Perfil.png" alt="Dante Pufahl trabajando en un proyecto de diseño y desarrollo"
+              class="about-img" />
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===== HABILIDADES ===== -->
+    <section id="habilidades" class="section section-alt">
+
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-num" aria-hidden="true">02</span>
+          <h2 class="section-title">Habilidades</h2>
+        </div>
+
+
+        <div class="skills-grid">
+
+
+          <!-- Frontend -->
+          <div class="skills-category">
+
+            <h3 class="skills-cat-title">Frontend</h3>
+
+            <div class="chips">
+
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">React</span>
+              <span class="chip">Tailwind CSS</span>
+
+            </div>
+
+          </div>
+
+
+          <!-- Backend -->
+          <div class="skills-category">
+
+            <h3 class="skills-cat-title">Backend</h3>
+
+            <div class="chips">
+
+              <span class="chip">C#</span>
+              <span class="chip">.NET</span>
+              <span class="chip">MySQL</span>
+
+            </div>
+
+          </div>
+
+
+          <!-- UX/UI -->
+          <div class="skills-category">
+
+            <h3 class="skills-cat-title">UX / UI</h3>
+
+            <div class="chips">
+
+              <span class="chip">Figma</span>
+              <span class="chip">UX Research</span>
+              <span class="chip">UI Design</span>
+              <span class="chip">Accesibilidad</span>
+
+            </div>
+
+          </div>
+
+
+          <!-- Herramientas -->
+          <div class="skills-category">
+
+            <h3 class="skills-cat-title">Herramientas</h3>
+
+            <div class="chips">
+
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">Supabase</span>
+              <span class="chip">Strapi</span>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===== PROYECTOS ===== -->
+    <section id="proyectos" class="section">
+
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-num" aria-hidden="true">03</span>
+          <h2 class="section-title">Proyectos</h2>
+        </div>
+
+
+        <div class="projects-grid">
+
+
+          <!-- ===== PROYECTO 1 ===== -->
+          <article class="project-card">
+
+            <div class="project-img-wrapper">
+
+              <img src="./img/paletaUX.webp"
+                alt="Captura de pantalla de Paleta UX, aplicación para crear paletas de colores y medir contraste"
+                class="project-img" />
+
+            </div>
+
+
+            <div class="project-body">
+
+              <h3 class="project-title">
+                Paleta UX — Generador de paletas de color
+              </h3>
+
+              <p class="project-desc">
+                Aplicación para crear paletas de colores armónicas o
+                aleatorias y comprobar fácilmente el contraste entre colores.
+                Realicé el diseño UX/UI y desarrollé el sistema de login y
+                guardado de paletas.
+              </p>
+
+
+              <div class="chips chips-sm">
+
+                <span class="chip chip-sm">React</span>
+                <span class="chip chip-sm">Supabase</span>
+                <span class="chip chip-sm">Tailwind CSS</span>
+                <span class="chip chip-sm">Figma</span>
+
+              </div>
+
+
+              <div class="project-links">
+
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary"
+                  aria-label="Ver demo de Paleta UX (nueva pestaña)">
+                  Demo
+                </a>
+
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost"
+                  aria-label="Ver código de Paleta UX en GitHub (nueva pestaña)">
+
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"
+                    aria-hidden="true">
+
+                    <path
+                      d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                  </svg>
+
+                  GitHub
+
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- ===== PROYECTO 2 ===== -->
+          <article class="project-card">
+
+            <div class="project-img-wrapper">
+
+              <img src="./img/pomodoro.webp"
+                alt="Captura de pantalla de Pomodoro Sonoro, aplicación de concentración con sonidos ambientales"
+                class="project-img" />
+
+            </div>
+
+
+            <div class="project-body">
+
+              <h3 class="project-title">
+                Pomodoro Sonoro — Timer de concentración
+              </h3>
+
+              <p class="project-desc">
+                Aplicación Pomodoro minimalista con sonidos ambientales
+                para mejorar la concentración. Realicé el reporte UX,
+                el diseño UI y el desarrollo, priorizando la simplicidad
+                y el foco.
+              </p>
+
+
+              <div class="chips chips-sm">
+
+                <span class="chip chip-sm">React</span>
+                <span class="chip chip-sm">Tailwind CSS</span>
+                <span class="chip chip-sm">Figma</span>
+
+              </div>
+
+
+              <div class="project-links">
+
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary"
+                  aria-label="Ver demo de Pomodoro Sonoro (nueva pestaña)">
+                  Demo
+                </a>
+
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost"
+                  aria-label="Ver código de Pomodoro Sonoro en GitHub (nueva pestaña)">
+
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"
+                    aria-hidden="true">
+
+                    <path
+                      d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                  </svg>
+
+                  GitHub
+
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- ===== PROYECTO 3 ===== -->
+          <article class="project-card">
+
+            <div class="project-img-wrapper">
+
+              <img src="./img/portfolioJRG.webp"
+                alt="Captura de pantalla del portfolio profesional para un analista de ciberseguridad"
+                class="project-img" />
+
+            </div>
+
+
+            <div class="project-body">
+
+              <h3 class="project-title">
+                Portfolio para Analista de Ciberseguridad
+              </h3>
+
+              <p class="project-desc">
+                Portfolio profesional desarrollado para un cliente real.
+                Realicé el diseño UI y el desarrollo frontend, incorporando
+                un CMS para facilitar la gestión del contenido.
+              </p>
+
+
+              <div class="chips chips-sm">
+
+                <span class="chip chip-sm">Astro</span>
+                <span class="chip chip-sm">Tailwind CSS</span>
+                <span class="chip chip-sm">Strapi</span>
+                <span class="chip chip-sm">Figma</span>
+
+              </div>
+
+
+              <div class="project-links">
+
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary"
+                  aria-label="Ver demo del portfolio de ciberseguridad (nueva pestaña)">
+                  Demo
+                </a>
+
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost"
+                  aria-label="Ver código del portfolio de ciberseguridad en GitHub (nueva pestaña)">
+
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"
+                    aria-hidden="true">
+
+                    <path
+                      d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                  </svg>
+                  GitHub
+
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===== CONTACTO ===== -->
+    <section id="contacto" class="section section-alt">
+
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-num" aria-hidden="true">04</span>
+          <h2 class="section-title">Contacto</h2>
+        </div>
+
+
+        <div class="contact-grid">
+
+
+          <div class="contact-info">
+
+            <p class="contact-intro">
+              Estoy abierto a oportunidades, proyectos y nuevas experiencias
+              donde pueda aportar desde el desarrollo frontend y el diseño UX/UI.
+            </p>
+
+
+            <ul class="contact-links" role="list">
+
+              <li>
+
+                <a href="mailto:dantepufahl.dev@gmail.com" class="contact-link"
+                  aria-label="Enviar un email a Dante Pufahl">
+
+
+
+                  dantepufahl.dev@gmail.com
+
+                </a>
+
+              </li>
+
+
+              <li>
+
+                <a href="https://github.com/DantePufahl" target="_blank" rel="noopener noreferrer" class="contact-link"
+                  aria-label="Perfil de GitHub de Dante Pufahl">
+
+                  GitHub / DantePufahl
+
+                </a>
+
+              </li>
+
+
+
+
+            </ul>
+
+          </div>
+
+
+          <!-- Formulario -->
+          <form class="contact-form" action="#" method="POST">
+
+            <div class="form-row">
+
+              <div class="form-group">
+
+                <label for="nombre">
+                  Nombre
+                </label>
+
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required
+                  autocomplete="given-name" />
+
+              </div>
+
+
+              <div class="form-group">
+
+                <label for="email">
+                  Email
+                </label>
+
+                <input type="email" id="email" name="email" placeholder="tu@email.com" required autocomplete="email" />
+
+              </div>
+
+            </div>
+
+
+            <div class="form-group">
+
+              <label for="asunto">
+                Asunto
+              </label>
+
+              <input type="text" id="asunto" name="asunto" placeholder="¿De qué querés hablar?" required />
+
+            </div>
+
+
+            <div class="form-group">
+
+              <label for="mensaje">
+                Mensaje
+              </label>
+
+              <textarea id="mensaje" name="mensaje" rows="5" placeholder="Contame sobre tu proyecto o consulta..."
+                required></textarea>
+
+            </div>
+
+
+            <button type="submit" class="btn btn-primary btn-full">
+
+              Enviar mensaje
+
+            </button>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+
+    <div class="container footer-inner">
+
+      <p class="footer-copy">
+        &copy; 2026 Dante Pufahl. Todos los derechos reservados.
+      </p>
+
+
+      <nav class="footer-nav" aria-label="Navegación del footer">
+
+        <a href="#sobre-mi" class="footer-link">
+          Sobre mí
+        </a>
+
+        <a href="#habilidades" class="footer-link">
+          Habilidades
+        </a>
+
+        <a href="#proyectos" class="footer-link">
+          Proyectos
+        </a>
+
+        <a href="#contacto" class="footer-link">
+          Contacto
+        </a>
+
+      </nav>
+
+
+      <a href="https://github.com/DantePufahl" target="_blank" rel="noopener noreferrer" class="footer-github"
+        aria-label="Perfil de GitHub de Dante Pufahl (abre en nueva pestaña)">
+
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"
+          aria-hidden="true">
+
+          <path
+            d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+        </svg>
+
+      </a>
+
+    </div>
+
+  </footer>
+
+</body>
+
+</html>
