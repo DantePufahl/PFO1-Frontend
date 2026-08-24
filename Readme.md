@@ -78,3 +78,9 @@ Quiero una landing minimalista, moderna y profesional orientada a un perfil de D
 
 No inventes información personal sobre mí. Cuando necesites información personal, indicá [COMPLETAR].
 """
+
+## Links
+
+- GitHub: https://github.com/DantePufahl/PFO1-Frontend
+- Vercel: https://pfo-1-frontend-wheat.vercel.app/
+
